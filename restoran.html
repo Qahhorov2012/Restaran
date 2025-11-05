@@ -1,0 +1,302 @@
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restoran Nomi — Oziq-ovqat va Yetkazib berish</title>
+  <meta name="description" content="Zamonaviy, responsiv restoran sayti: menyu, buyurtma, aloqa va galereya bo'limlari." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">RN</div>
+        <div>
+          <div style="font-size:1.05rem">Oilaviy Restoran</div>
+          <div class="muted" style="font-size:.85rem">Halol taomlar & kafe</div>
+        </div>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" />
+      <label class="hamburger" for="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu">
+        <a href="#menyu">Menyu</a>
+        <a href="#bizhaqimizda">Biz haqimizda</a>
+        <a href="#galereya">Galereya</a>
+        <a href="#aloqa">Aloqa</a>
+        <a class="btn" href="#aloqa">Stol bron qilish</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div>
+      <span class="badge">🍽️ Yangi menyu — 2025 kuz</span>
+      <h1>Shahar markazidagi halol restoran: yangi, mazali taomlar va tez yetkazib berish</h1>
+      <p>Nonushta, tushlik va kechki ovqat uchun ajoyib tanlovlar. Onlayn buyurtma qiling yoki hozirning o'zida stolni bron qiling.</p>
+      <div class="cta">
+        <a class="btn" href="#menyu">Menyuni ko'rish</a>
+        <a class="btn outline" href="#aloqa">Bron qilish</a>
+      </div>
+      <div class="info-row">
+        <div class="pill">⏰ 10:00 – 23:00</div>
+        <div class="pill">📍 Toshkent, Mirzo Ulug'bek</div>
+        <div class="pill">🚚 40 daqiqada yetkazib berish</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Restoran taomi" style="border-radius:18px" />
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=800&auto=format&fit=crop" alt="Burger" />
+        <img src="https://images.unsplash.com/photo-1544025162-8e18f1fbb6b9?q=80&w=800&auto=format&fit=crop" alt="Steyk" />
+        <img src="https://images.unsplash.com/photo-1481931715705-36f0e4e9fd07?q=80&w=800&auto=format&fit=crop" alt="Salat" />
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Desert" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MENYU -->
+  <section id="menyu" class="container">
+    <div class="section-head">
+      <h2>Menyu</h2>
+      <p>Eng ko'p buyurtma qilinadigan taomlar</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <input checked id="tab-1" name="tabs" type="radio" />
+      <label for="tab-1">🍔 Fast-food</label>
+      <input id="tab-2" name="tabs" type="radio" />
+      <label for="tab-2">🥗 Salatlar</label>
+      <input id="tab-3" name="tabs" type="radio" />
+      <label for="tab-3">🍰 Desertlar</label>
+
+      <div class="panels">
+        <!-- Panel 1 -->
+        <div id="panel-1" class="tab-panel">
+          <div class="grid">
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop" alt="Cheese Burger" />
+              <div class="body">
+                <h3>Cheese Burger</h3>
+                <p class="muted">Grilda qovurilgan mol go'shti, pishloq, karamellashgan piyoz</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">35 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1544025162-8e18f1fbb6b9?q=80&w=1200&auto=format&fit=crop" alt="Steyk" />
+              <div class="body">
+                <h3>Ribeye Steyk</h3>
+                <p class="muted">O'rta pishgan, murch sousi bilan</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">120 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=1200&auto=format&fit=crop" alt="Pitsa" />
+              <div class="body">
+                <h3>Margherita Pitsa</h3>
+                <p class="muted">Pomidor sousi, motsarella, rayhon</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">55 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 2 -->
+        <div id="panel-2" class="tab-panel">
+          <div class="grid">
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1200&auto=format&fit=crop" alt="Grecheskiy salat" />
+              <div class="body">
+                <h3>Yunon salati</h3>
+                <p class="muted">Bodring, pomidor, fetta, zaytun</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">32 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=1200&auto=format&fit=crop" alt="Tovuqli salat" />
+              <div class="body">
+                <h3>Tovuqli salat</h3>
+                <p class="muted">Gril tovuq, qo'ziqorin, parmezan</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">38 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=1200&auto=format&fit=crop" alt="Avokado salat" />
+              <div class="body">
+                <h3>Avokado salat</h3>
+                <p class="muted">Avokado, ismaloq, yengil limon sousi</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">41 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 3 -->
+        <div id="panel-3" class="tab-panel">
+          <div class="grid">
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=1200&auto=format&fit=crop" alt="Cheesecake" />
+              <div class="body">
+                <h3>Nyu-York Cheesecake</h3>
+                <p class="muted">Yengil va mayin, qulupnay sousi bilan</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">28 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa?q=80&w=1200&auto=format&fit=crop" alt="Tiramisu" />
+              <div class="body">
+                <h3>Tiramisu</h3>
+                <p class="muted">Klassik italyan deserti</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">30 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1514517220031-66ee9f0b0b14?q=80&w=1200&auto=format&fit=crop" alt="Choco Lava" />
+              <div class="body">
+                <h3>Choco Lava</h3>
+                <p class="muted">Issiq shokoladli fondant, muzqaymoq bilan</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.6rem">
+                  <span class="price">33 000 so'm</span>
+                  <a href="#aloqa" class="btn">Buyurtma</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIZ HAQIMIZDA -->
+  <section id="bizhaqimizda" class="container">
+    <div class="section-head">
+      <h2>Biz haqimizda</h2>
+      <p>Mahalliy fermerlardan yangi mahsulotlar</p>
+    </div>
+    <div class="about">
+      <div>
+        <h3>Nega bizni tanlashadi?</h3>
+        <ul class="muted" style="line-height:1.8">
+          <li>✅ Halol va sifatli ingredientlar</li>
+          <li>✅ 40 daqiqagacha tez yetkazib berish</li>
+          <li>✅ Oila va do'stlar uchun qulay muhit</li>
+          <li>✅ Onlayn bron qilish va cashback</li>
+        </ul>
+        <p class="muted">2018-yildan beri mehmonlarimizga xizmat ko'rsatib kelmoqdamiz. Har bir taom sevgi bilan tayyorlanadi.</p>
+      </div>
+      <div class="img">
+        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1400&auto=format&fit=crop" alt="Restoran interyeri" />
+      </div>
+    </div>
+  </section>
+
+  <!-- GALEREYA -->
+  <section id="galereya" class="container">
+    <div class="section-head">
+      <h2>Galereya</h2>
+      <p>Atmosfera va taomlardan lavhalar</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800&auto=format&fit=crop" alt="Stol bezagi" />
+      <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=800&auto=format&fit=crop" alt="Kofe" />
+      <img src="https://images.unsplash.com/photo-1526312426976-593c2b999f3b?q=80&w=800&auto=format&fit=crop" alt="Taom" />
+      <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=800&auto=format&fit=crop" alt="Pitsa pechi" />
+      <img src="https://images.unsplash.com/photo-1541542684-4a0b62a2c3d9?q=80&w=800&auto=format&fit=crop" alt="Bar" />
+      <img src="https://images.unsplash.com/photo-1550547660-6b1b1f7f3f51?q=80&w=800&auto=format&fit=crop" alt="Burger" />
+      <img src="https://images.unsplash.com/photo-1544025162-8e18f1fbb6b9?q=80&w=800&auto=format&fit=crop" alt="Steyk" />
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Desert" />
+    </div>
+  </section>
+
+  <!-- ALOQA / BRON QILISH -->
+  <section id="aloqa" class="container">
+    <div class="section-head">
+      <h2>Bron qilish & Aloqa</h2>
+      <p>Bizga yozing — 10:00–23:00</p>
+    </div>
+    <div class="about">
+      <form onsubmit="event.preventDefault(); alert('Rahmat! Arizangiz qabul qilindi.');">
+        <div class="two">
+          <input required placeholder="Ismingiz" />
+          <input required type="tel" placeholder="Telefon" />
+        </div>
+        <div class="two">
+          <input type="date" required />
+          <select required>
+            <option value="">Vaqtni tanlang</option>
+            <option>12:00</option>
+            <option>13:00</option>
+            <option>14:00</option>
+            <option>19:00</option>
+            <option>20:00</option>
+          </select>
+        </div>
+        <textarea placeholder="Izoh (ixtiyoriy)"></textarea>
+        <button class="btn" type="submit">Yuborish</button>
+      </form>
+      <div>
+        <div class="card" style="padding:1rem">
+          <h3 style="margin-top:0">Manzil</h3>
+          <p class="muted">Toshkent, Mirzo Ulug'bek tumani, Mustaqillik ko'chasi 12</p>
+          <div class="info-row">
+            <div class="pill">☎️ +998 90 123 45 67</div>
+            <div class="pill">✉️ hello@restoran.uz</div>
+          </div>
+          <div style="height:260px;overflow:hidden;border-radius:14px;border:1px solid #1f2535;margin-top:1rem">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?q=80&w=1600&auto=format&fit=crop" alt="Xarita placeholder" style="width:100%;height:100%;object-fit:cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container foot">
+      <div>© <span id="year"></span> Oilaviy Restoran. Barcha huquqlar himoyalangan.</div>
+      <div class="social">
+        <a href="#" aria-label="Telegram">TG</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Joriy yil
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
